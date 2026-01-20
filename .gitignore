@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# SUMO Generated Files
+sumo_files/
+*.nod.xml
+*.edg.xml
+*.net.xml
+*.rou.xml
+*.sumocfg
+*.xml
+
+# Spark Checkpoints
+checkpoint_dir/
+spark-warehouse/
+
+# Airflow
+airflow.db
+airflow.cfg
+webserver_config.py
+logs/
+
+# YOLOv8
+*.pt
+runs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Docker
+docker-compose.override.yml
